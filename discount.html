@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Browser</title>
+</head>
+
+<body>
+  <h1>
+    javascript operation
+  </h1>
+
+  <script>
+
+    var bill = Number(prompt("Enter the bill "));
+    let finalbill;
+    let pay;
+    
+    if(bill>=5000){
+
+      alert("you get 20 % discount");
+      finalbill=bill*20/100;
+      document.write("<h1>Your discount is " + finalbill + "</h1>");
+      pay=bill-finalbill;
+      document.write(" payable amount is "+pay);
+      
+
+    }
+    
+    else if(bill>=3000){
+      
+      alert("you get 10% discount");
+      finalbill=bill*10/100;
+      document.write("<h1>Your discount is " + finalbill + "</h1>");
+      pay=bill-finalbill;
+      document.write("payable amount is "+pay);
+
+      
+    }
+
+     else if(bill>=1000){
+      
+      alert("you get 5% discount");
+      finalbill=bill*5/100;
+      document.write("<h1>Your discount is " + finalbill + "</h1>");
+      pay=bill-finalbill;
+      document.write("payable amount is "+pay);
+
+      
+    }
+    
+    
+     else{
+
+      alert("NO discouuttttt????");
+
+     }
+
+
+  </script>
+
+</body>
+
+</html>
